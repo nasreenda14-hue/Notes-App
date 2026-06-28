@@ -1,0 +1,83 @@
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  text-align: center;
+  font-family: sans-serif ;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+  }
+
+  textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+  }
+
+  button {
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: #0ba6ff;
+    border: none;
+    border-radius: 5px;
+    color: white;
+  }
+  .notes {
+    margin-top: 20px;
+  }
+  .card {
+    height: 120px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 10px;
+    text-align: left;
+  }
+  .del-btn {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    float: right;
+  }
+  .edit-btn {
+    background-color: #0ba6ff;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    float: right;
+    margin-right: 10px;
+  }
+
+  .header{
+    color:red
+  }
+  .para{
+    color:green;
+  }
+
+  .btn-ok{
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+    
+  }
+
+  .btn-ok:hover{
+    background-color: orange;
+  }
+
+  .btn-clk{
+    background-color: yellow;
+    color: black;
+    cursor: pointer;
+    margin: 20px;
+
+  }
+  .btn-clk:hover{
+    background-color: aqua;
+  }
